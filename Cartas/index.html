@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Simulación de Cartas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>🃏 Simulación de Cartas</h1>
+
+<div class="panel-control">
+  <input type="number" id="lanzamientos" placeholder="Cantidad de lanzamientos">
+  <button id="btnJugar">Jugar</button>
+</div>
+
+<div class="mesa">
+  <div id="cartas" class="cartas"></div>
+</div>
+
+<div class="resultados">
+  <div>
+    <h3>Conteo</h3>
+    <div id="conteo"></div>
+  </div>
+
+  <div>
+    <h3>Porcentajes</h3>
+    <div id="porcentajes"></div>
+  </div>
+
+  <div>
+    <h3>Repeticiones</h3>
+    <div id="repetidos"></div>
+  </div>
+</div>
+
+<h3>📜 Historial de Jugadas</h3>
+<div id="historial" class="historial"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

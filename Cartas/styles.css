@@ -1,0 +1,88 @@
+body {
+  font-family: Arial;
+  background: radial-gradient(circle, #1b5e20, #0d1b2a);
+  color: white;
+  text-align: center;
+}
+
+.panel-control {
+  margin: 20px;
+}
+
+input, button {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  background: #ff1744;
+  color: white;
+  cursor: pointer;
+}
+
+.mesa {
+  height: 180px;
+}
+
+.cartas {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* Cartas grandes */
+.carta-img {
+  width: 90px;
+  height: 130px;
+  opacity: 0;
+  transform: translateY(-150px);
+  animation: repartir 0.5s forwards;
+}
+
+@keyframes repartir {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* HISTORIAL */
+.historial {
+  max-height: 300px;
+  overflow-y: auto;
+  margin: 20px;
+  padding: 10px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 10px;
+}
+
+.ronda {
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.mini-cartas {
+  display: flex;
+  gap: 5px;
+  margin-top: 5px;
+}
+
+.mini-carta {
+  width: 40px;
+  height: 60px;
+}
+
+/* RESULTADOS */
+.resultados {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.resultados div {
+  background: rgba(255,255,255,0.1);
+  padding: 10px;
+  border-radius: 10px;
+  margin: 10px;
+}
