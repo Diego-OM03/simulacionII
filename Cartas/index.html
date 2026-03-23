@@ -3,6 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <title>Simulación de Cartas</title>
+
+  <!-- RESPONSIVE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -10,13 +14,15 @@
 <h1>🃏 Simulación de Cartas</h1>
 
 <div class="panel-control">
-  <input type="number" id="lanzamientos" placeholder="Cantidad de lanzamientos">
+  <input type="number" id="lanzamientos" placeholder="Cantidad de lanzamientos" min="1" step="1">
   <button id="btnJugar">Jugar</button>
 </div>
 
 <div class="mesa">
   <div id="cartas" class="cartas"></div>
 </div>
+
+
 
 <div class="resultados">
   <div>

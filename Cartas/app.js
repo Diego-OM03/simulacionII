@@ -1,8 +1,16 @@
-const valores = ["A", "2", "3", "4", "5", "6", "7", "8", "9", "10", "J", "Q", "K"];
-const palos = ["clubs", "diamonds", "hearts", "spades"];
+const valores = ["A","2","3","4","5","6","7","8","9","10","J","Q","K"];
+const palos = ["clubs","diamonds","hearts","spades"];
 
 const btn = document.getElementById("btnJugar");
 btn.addEventListener("click", jugar);
+
+// ===== VALIDACIÓN ENTEROS =====
+function validarEntero(valor) {
+  if (!Number.isInteger(valor) || valor <= 0) {
+    return false;
+  }
+  return true;
+}
 
 // ===== CARTA =====
 function cartaAleatoria() {
@@ -30,9 +38,6 @@ function repartirCartasAnimado(jugada) {
       const img = document.createElement("img");
       img.src = carta.imagen;
       img.classList.add("carta-img");
-
-      img.onerror = () => img.src = "img/error.png";
-
       contenedor.appendChild(img);
     }, i * 250);
   });
@@ -82,7 +87,7 @@ function agregarAlHistorial(jugada, ronda) {
   historial.prepend(div);
 }
 
-// ===== INICIALIZAR =====
+// ===== INIT =====
 function initConteo() {
   let c = {};
   valores.forEach(v => c[v] = 0);
@@ -121,10 +126,12 @@ function mostrarResultados(conteo, repeticiones, total) {
 
 // ===== MAIN =====
 function jugar() {
-  const n = parseInt(document.getElementById("lanzamientos").value);
+  let input = document.getElementById("lanzamientos").value;
+  let n = Number(input);
 
-  if (!n || n <= 0) {
-    alert("Pon un número válido 😐");
+  // VALIDACIÓN FUERTE
+  if (!validarEntero(n)) {
+    alert("Solo se permiten números enteros positivos 😐");
     return;
   }
 

@@ -6,6 +6,10 @@ body {
 }
 
 .panel-control {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
   margin: 20px;
 }
 
@@ -31,7 +35,7 @@ button {
   gap: 15px;
 }
 
-/* Cartas grandes */
+/* CARTAS */
 .carta-img {
   width: 90px;
   height: 130px;
@@ -85,4 +89,38 @@ button {
   padding: 10px;
   border-radius: 10px;
   margin: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .carta-img {
+    width: 70px;
+    height: 100px;
+  }
+
+  .mini-carta {
+    width: 30px;
+    height: 45px;
+  }
+
+  .resultados {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .resultados div {
+    width: 80%;
+  }
+}
+
+@media (max-width: 480px) {
+  .carta-img {
+    width: 60px;
+    height: 90px;
+  }
+
+  .mini-carta {
+    width: 25px;
+    height: 40px;
+  }
 }
